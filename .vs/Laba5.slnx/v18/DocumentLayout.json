@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba5\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{58531990-EB4E-4218-9A40-96DCA0B007F4}|Laba5\\Laba5.vcxproj|C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba5\\Laba5\\Laba5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{58531990-EB4E-4218-9A40-96DCA0B007F4}|Laba5\\Laba5.vcxproj|solutionrelative:Laba5\\Laba5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{55C9B0C8-706A-4521-80E1-AB3EF2BDCB19}|Laba5_new\\Laba5_new.vcxproj|C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba5\\Laba5_new\\Laba5_new.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{55C9B0C8-706A-4521-80E1-AB3EF2BDCB19}|Laba5_new\\Laba5_new.vcxproj|solutionrelative:Laba5_new\\Laba5_new.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba5\\Laba5\\Laba5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Laba5\\Laba5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,12 +31,25 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Laba5_new.cpp",
+              "DocumentMoniker": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba5\\Laba5_new\\Laba5_new.cpp",
+              "RelativeDocumentMoniker": "Laba5_new\\Laba5_new.cpp",
+              "ToolTip": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba5\\Laba5_new\\Laba5_new.cpp*",
+              "RelativeToolTip": "Laba5_new\\Laba5_new.cpp*",
+              "ViewState": "AgIAADgAAAAAAAAAAAAowFAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-22T20:03:16.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Laba5.cpp",
               "DocumentMoniker": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba5\\Laba5\\Laba5.cpp",
               "RelativeDocumentMoniker": "Laba5\\Laba5.cpp",
               "ToolTip": "C:\\Users\\filip\\OneDrive\\Desktop\\2 term\\POP\\Laba5\\Laba5\\Laba5.cpp",
               "RelativeToolTip": "Laba5\\Laba5.cpp",
-              "ViewState": "AgIAACgAAAAAAAAAAAAowFYAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowF0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-04-22T18:29:53.718Z",
               "EditorCaption": ""

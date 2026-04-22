@@ -5,8 +5,8 @@
 
 using namespace std;
 
-const int ROWS = 10000;
-const int COLS = 10000;
+const int ROWS = 12000;
+const int COLS = 12000;
 
 void init_matrix(vector<vector<int>>& matrix) {
     for (int i = 0; i < ROWS; i++) {
@@ -14,7 +14,7 @@ void init_matrix(vector<vector<int>>& matrix) {
             matrix[i][j] = i + j;
         }
     }
-    matrix[1][COLS-1] = -1000000;
+    matrix[10][0] = -2000000;
 }
 
 void calculate_total_sum(const vector<vector<int>>& matrix, int num_threads) {
@@ -24,12 +24,12 @@ void calculate_total_sum(const vector<vector<int>>& matrix, int num_threads) {
 #pragma omp parallel for reduction(+:total_sum) num_threads(num_threads)
     for (int i = 0; i < ROWS; i++) {
         for (int j = 0; j < COLS; j++) {
-            total_sum += matrix[i][j];
+            total_sum += (long long)matrix[i][j];
         }
     }
 
     double t2 = omp_get_wtime();
-    printf("[Sum Task] Threads: %2d | Result: %lld | Time: %f sec\n", num_threads, total_sum, t2 - t1);
+    printf("[Sum Task] Threads: %2d | Result: %15lld | Time: %f sec\n", num_threads, total_sum, t2 - t1);
 }
 
 void find_min_row_sum(const vector<vector<int>>& matrix, int num_threads) {
@@ -45,19 +45,20 @@ void find_min_row_sum(const vector<vector<int>>& matrix, int num_threads) {
             for (int j = 0; j < COLS; j++) {
                 current_row_sum += (long long)matrix[i][j];
             }
-
+            if (current_row_sum < min_sum) {
 #pragma omp critical
-            {
-                if (current_row_sum < min_sum) {
-                    min_sum = current_row_sum;
-                    min_row_index = i;
+                {
+                    if (current_row_sum < min_sum) {
+                        min_sum = current_row_sum;
+                        min_row_index = i;
+                    }
                 }
             }
         }
     }
 
     double t2 = omp_get_wtime();
-    printf("[Min Task] Threads: %2d | Row: %d, Sum: %lld | Time: %f sec\n", num_threads, min_row_index, min_sum, t2 - t1);
+    printf("[Min Task] Threads: %2d | Row: %5d | Sum: %10lld | Time: %f sec\n", num_threads, min_row_index, min_sum, t2 - t1);
 }
 
 int main() {
@@ -65,7 +66,7 @@ int main() {
     init_matrix(matrix);
 
     omp_set_nested(1);
-    int threads_variants[] = { 2, 4, 8, 16 };
+    int threads_variants[] = { 1,2, 4, 8 };
 
     for (int n : threads_variants) {
         cout << "\n=== RUNNING TEST: " << n << " threads per task ===" << endl;
@@ -85,7 +86,7 @@ int main() {
         }
 
         double end_total = omp_get_wtime();
-        cout << "Total execution time: " << end_total - start_total << " seconds" << endl;
+        printf(">>> Final time for %d threads: %f seconds\n", n, end_total - start_total);
     }
 
     return 0;

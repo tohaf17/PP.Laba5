@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Laba5/Laba5.vcxproj" />
+  <Project Path="Laba5_new/Laba5_new.vcxproj" Id="55c9b0c8-706a-4521-80e1-ab3ef2bdcb19" />
 </Solution>

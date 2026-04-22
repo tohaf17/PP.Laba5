@@ -21,8 +21,8 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{58531990-eb4e-4218-9a40-96dca0b007f4}</ProjectGuid>
-    <RootNamespace>Laba5</RootNamespace>
+    <ProjectGuid>{55c9b0c8-706a-4521-80e1-ab3ef2bdcb19}</ProjectGuid>
+    <RootNamespace>Laba5new</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -127,7 +127,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Laba5.cpp" />
+    <ClCompile Include="Laba5_new.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
